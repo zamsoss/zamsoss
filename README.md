@@ -50,7 +50,7 @@ apps empresariales. También me gusta el frontend con **Astro**, el
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=zamsoss&repo=payment_recurrente&theme=transparent&hide_border=true&title_color=ff2d2d&icon_color=ff2d2d&text_color=f0f0f0&bg_color=0a0a0f&border_color=30363d" alt="payment_recurrente">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=zamsoss&repo=hobbitenango-astro&theme=transparent&hide_border=true&title_color=ff2d2d&icon_color=ff2d2d&text_color=f0f0f0&bg_color=0a0a0f&border_color=30363d" alt="hobbitenango-astro">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=zamsoss&repo=amigo-secreto-oracle-one&theme=transparent&hide_border=true&title_color=ff2d2d&icon_color=ff2d2d&text_color=f0f0f0&bg_color=0a0a0f&border_color=30363d" alt="amigo-secreto-oracle-one">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=zamsoss&repo=Odoo-Wetravel&theme=transparent&hide_border=true&title_color=ff2d2d&icon_color=ff2d2d&text_color=f0f0f0&bg_color=0a0a0f&border_color=30363d" alt="Odoo-Wetravel">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=zamsoss&repo=l10n-sv&theme=transparent&hide_border=true&title_color=ff2d2d&icon_color=ff2d2d&text_color=f0f0f0&bg_color=0a0a0f&border_color=30363d" alt="l10n-sv">
 </p>
